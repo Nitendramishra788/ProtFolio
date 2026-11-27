@@ -1,12 +1,14 @@
 
-
+import EngineeringBackground from "../src/background/EngineeringBackground/EngineeringBackground";
 
 function App() {
 
 
   return (
    <>
-   <h1>hello</h1>
+  <EngineeringBackground>
+    <h1>hello</h1>
+  </EngineeringBackground>
    </>
   )
 }
