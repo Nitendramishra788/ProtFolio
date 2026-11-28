@@ -18,6 +18,7 @@ import "../src/componet/NavBar/NavBar.css"
 // this is part of importing sections 
 
 import "../src/section/home/home.css";
+import "../src/section/about/about.css";
 
 import App from './App.jsx'
 
