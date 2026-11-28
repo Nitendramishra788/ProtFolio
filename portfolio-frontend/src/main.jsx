@@ -1,5 +1,6 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import "./index.css";
 
 // importing background css file
 import "../src/background/EngineeringBackground/EngineeringBackground.css";
@@ -8,6 +9,10 @@ import "../src/background/layers/ElectronicLayer/ElectronicLayer.css";
 import "../src/background/layers/MechanicalLayer/MechanicalLayer.css";
 import "../src/background/layers/ScientificLayer/ScientificLayer.css";
 import "../src/background/layers/SoftwareLayer/SoftwareLayer.css";
+
+
+// THIS IS part of importing component 
+import "../src/componet/NavBar/NavBar.css"
 
 import App from './App.jsx'
 

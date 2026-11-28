@@ -1,5 +1,6 @@
 
 import EngineeringBackground from "../src/background/EngineeringBackground/EngineeringBackground";
+import MainLayout from "./layouts/MainLayout";
 
 function App() {
 
@@ -7,7 +8,7 @@ function App() {
   return (
    <>
   <EngineeringBackground>
-    <h1>hello</h1>
+    <MainLayout/>
   </EngineeringBackground>
    </>
   )

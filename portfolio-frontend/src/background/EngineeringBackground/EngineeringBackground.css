@@ -17,6 +17,11 @@
     );
 }
 
+
+/* *{
+  color: white;
+}; */
+
 /* Blueprint Grid */
 
 .engineering-background__grid {
@@ -289,4 +294,15 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+
+.engineering-background {
+  position: relative;
+  min-height: 100vh;
+}
+
+.engineering-background__content {
+  position: relative;
+  z-index: 10;
 }
