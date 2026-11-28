@@ -19,6 +19,8 @@ import "../src/componet/NavBar/NavBar.css"
 
 import "../src/section/home/home.css";
 import "../src/section/about/about.css";
+import "../src/section/skills/skills.css";
+import "../src/section/skills/skillsCard.css";
 
 import App from './App.jsx'
 
