@@ -3,7 +3,9 @@ import Home from "../section/home/home";
 import About from "../section/about/about";
 import Skills from "../section/skills/skills";
 import Projects from "../section/projects/projects";
-import Contact  from "../section/Contact/Contact"; 
+import Contact  from "../section/Contact/Contact";
+
+
 
 
 
@@ -11,7 +13,7 @@ function MainLayout() {
   return (
     <>
   <NavBar/>
-        <Home/>
+         <Home/>
         <About/>
         <Skills/>
         <Projects/>

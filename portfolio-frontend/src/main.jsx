@@ -14,6 +14,11 @@ import "../src/background/layers/SoftwareLayer/SoftwareLayer.css";
 // THIS IS part of importing component 
 import "../src/componet/NavBar/NavBar.css"
 
+
+// this is part of importing sections 
+
+import "../src/section/home/home.css";
+
 import App from './App.jsx'
 
 createRoot(document.getElementById('root')).render(
