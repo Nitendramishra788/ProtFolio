@@ -1,0 +1,536 @@
+.engineering-projects {
+  position: relative;
+  isolation: isolate;
+
+  width: min(1100px, calc(100% - 150px));
+  min-height: 600px;
+
+  margin: 40px auto;
+  padding: 32px 38px;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(5, 16, 28, 0.88),
+      rgba(5, 11, 21, 0.76)
+    );
+
+  border: 1px solid rgba(66, 223, 255, 0.22);
+  border-radius: 18px;
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 0 35px rgba(66, 223, 255, 0.035),
+    inset 0 0 35px rgba(66, 223, 255, 0.02);
+
+  color: #d9f4ff;
+}
+
+
+/* =========================================
+   AMBIENT GLOW
+========================================= */
+
+.engineering-projects::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(55, 210, 255, 0.08),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 80% 75%,
+      rgba(100, 90, 255, 0.06),
+      transparent 30%
+    );
+
+  z-index: -1;
+
+  animation: projectsAmbientPulse 7s ease-in-out infinite alternate;
+}
+
+@keyframes projectsAmbientPulse {
+
+  from {
+    opacity: 0.5;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.projects-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid rgba(66, 223, 255, 0.12);
+}
+
+.projects-header__label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #73eaff;
+
+  font-family: monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.projects-header__dot {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+
+  background: #42dfff;
+
+  box-shadow:
+    0 0 6px #42dfff,
+    0 0 12px rgba(66, 223, 255, 0.7);
+
+  animation: projectsHeaderDot 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes projectsHeaderDot {
+
+  from {
+    opacity: 0.45;
+  }
+
+  to {
+    opacity: 1;
+  }
+
+}
+
+.projects-header__status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: rgba(217, 244, 255, 0.45);
+
+  font-family: monospace;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.projects-header__status span {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: #42dfff;
+
+  box-shadow: 0 0 7px #42dfff;
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+.projects-intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  gap: 40px;
+
+  padding: 34px 0 30px;
+}
+
+.projects-intro__main {
+  max-width: 650px;
+}
+
+.projects-eyebrow {
+  display: block;
+
+  margin-bottom: 10px;
+
+  color: rgba(66, 223, 255, 0.55);
+
+  font-family: monospace;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.projects-title {
+  margin: 0;
+
+  color: #e7faff;
+
+  font-family: monospace;
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+.projects-title span {
+  display: block;
+
+  color: #42dfff;
+
+  text-shadow:
+    0 0 12px rgba(66, 223, 255, 0.18);
+}
+
+.projects-description {
+  max-width: 590px;
+
+  margin: 18px 0 0;
+
+  color: rgba(217, 244, 255, 0.55);
+
+  font-family: monospace;
+  font-size: 12px;
+  line-height: 1.8;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   SYSTEM INFORMATION
+========================================= */
+
+.projects-system-info {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+
+  gap: 22px;
+
+  flex-shrink: 0;
+}
+
+.projects-system-info__item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.projects-system-info__item span {
+  color: rgba(217, 244, 255, 0.32);
+
+  font-family: monospace;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.projects-system-info__item strong {
+  color: #72eaff;
+
+  font-family: monospace;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   PROJECT GRID
+========================================= */
+
+.projects-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 22px;
+
+  padding: 10px 0 35px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.projects-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-top: 18px;
+
+  border-top: 1px solid rgba(66, 223, 255, 0.1);
+
+  color: rgba(217, 244, 255, 0.28);
+
+  font-family: monospace;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+
+/* =========================================
+   HUD CORNERS
+========================================= */
+
+.projects-corner {
+  position: absolute;
+
+  width: 18px;
+  height: 18px;
+
+  pointer-events: none;
+
+  z-index: 5;
+}
+
+.projects-corner--tl {
+  top: 0;
+  left: 0;
+
+  border-top: 2px solid #42dfff;
+  border-left: 2px solid #42dfff;
+}
+
+.projects-corner--tr {
+  top: 0;
+  right: 0;
+
+  border-top: 2px solid #42dfff;
+  border-right: 2px solid #42dfff;
+}
+
+.projects-corner--bl {
+  bottom: 0;
+  left: 0;
+
+  border-bottom: 2px solid #42dfff;
+  border-left: 2px solid #42dfff;
+}
+
+.projects-corner--br {
+  bottom: 0;
+  right: 0;
+
+  border-bottom: 2px solid #42dfff;
+  border-right: 2px solid #42dfff;
+}
+
+
+/* =========================================
+   SCANLINE
+========================================= */
+
+.projects-scanline {
+  position: absolute;
+
+  left: 0;
+  right: 0;
+
+  top: -10%;
+
+  height: 1px;
+
+  pointer-events: none;
+
+  background: rgba(66, 223, 255, 0.25);
+
+  box-shadow:
+    0 0 8px rgba(66, 223, 255, 0.25);
+
+  animation: projectsScan 8s linear infinite;
+
+  opacity: 0.35;
+}
+
+@keyframes projectsScan {
+
+  from {
+    top: -10%;
+  }
+
+  to {
+    top: 110%;
+  }
+
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+  .engineering-projects {
+    width: min(900px, calc(100% - 80px));
+
+    padding: 28px;
+  }
+
+  .projects-intro {
+    align-items: flex-start;
+
+    flex-direction: column;
+  }
+
+  .projects-system-info {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .engineering-projects {
+    width: calc(100% - 32px);
+
+    margin: 30px auto;
+
+    padding: 24px 20px;
+
+    border-radius: 14px;
+  }
+
+  .projects-header__status {
+    display: none;
+  }
+
+  .projects-intro {
+    padding: 28px 0 24px;
+
+    gap: 25px;
+  }
+
+  .projects-title {
+    font-size: 30px;
+  }
+
+  .projects-description {
+    font-size: 11px;
+  }
+
+  .projects-system-info {
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 10px;
+  }
+
+  .projects-system-info__item strong {
+    font-size: 9px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .projects-footer {
+    gap: 12px;
+
+    flex-wrap: wrap;
+  }
+
+  .projects-footer span:last-child {
+    display: none;
+  }
+
+}
+
+
+/* =========================================
+   SMALL PHONE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .engineering-projects {
+    width: calc(100% - 20px);
+
+    padding: 20px 14px;
+
+    margin: 25px auto;
+  }
+
+  .projects-header__label {
+    font-size: 8px;
+
+    letter-spacing: 1px;
+  }
+
+  .projects-title {
+    font-size: 25px;
+  }
+
+  .projects-description {
+    font-size: 10px;
+
+    line-height: 1.7;
+  }
+
+  .projects-system-info {
+    grid-template-columns: 1fr 1fr 1fr;
+
+    gap: 7px;
+  }
+
+  .projects-system-info__item span {
+    font-size: 7px;
+  }
+
+  .projects-system-info__item strong {
+    font-size: 8px;
+  }
+
+  .projects-footer {
+    font-size: 7px;
+  }
+
+  .projects-corner {
+    width: 13px;
+    height: 13px;
+  }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .engineering-projects *,
+  .engineering-projects::before {
+    animation: none !important;
+  }
+
+}
