@@ -23,6 +23,7 @@ import "../src/section/skills/skills.css";
 import "../src/section/skills/skillsCard.css";
 import "../src/section/projects/projects.css";
 import "../src/section/projects/projectCard.css";
+import "../src/section/Contact/Contact.css";
 
 import App from './App.jsx'
 
