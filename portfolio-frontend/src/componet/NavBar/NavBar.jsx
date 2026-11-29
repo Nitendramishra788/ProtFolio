@@ -19,7 +19,7 @@ function NavBar() {
     { id: "skills", label: "SKILLS", icon: Code2 },
     { id: "projects", label: "PROJECTS", icon: FolderGit2 },
     { id: "contact", label: "CONTACT", icon: Mail },
-    { id: "admin", label: "ADMIN", icon: ShieldCheck },
+    { id: "admin", label: "ADMIN", icon: ShieldCheck , link: "http://localhost:5174/admin/login" },
   ];
 
   const handleNavClick = (id) => {
@@ -41,7 +41,7 @@ function NavBar() {
 
             return (
               <a
-                href={`#${item.id}`}
+                href={item.link || `#${item.id}`}
                 key={item.id}
                 onClick={() => handleNavClick(item.id)}
                 className={`engineering-nav-item ${
