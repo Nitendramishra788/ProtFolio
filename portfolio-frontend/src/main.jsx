@@ -13,6 +13,8 @@ import "../src/background/layers/SoftwareLayer/SoftwareLayer.css";
 
 // THIS IS part of importing component 
 import "../src/componet/NavBar/NavBar.css"
+import "../src/componet/EngineeringLoader/EngineeringLoader.css";
+import "../src/componet/EngineeringNotFound/EngineeringNotFound.css";
 
 
 // this is part of importing sections 
