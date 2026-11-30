@@ -1,8 +1,9 @@
 import React, { useState } from "react";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
-import useAuth from "../hooks/useAuth";
+// import useAuth from "../hooks/useAuth";
 import toast from "react-hot-toast";
+import { useAuth } from "../context/AuthContext";
 
 function Login() {
   const { login } = useAuth();
@@ -29,13 +30,14 @@ function Login() {
         formData
       );
 
-      localStorage.setItem("token", data.token);
+      // localStorage.setItem("token", data.token);
 
-      login();
-
-      navigate("/admin");
+      // login();
+      login(data.token);
 
       toast.success("Admin login successfuly")
+
+      navigate("/admin", { replace: true });
 
     } catch (error) {
       console.log(error);
