@@ -19,7 +19,7 @@ function NavBar() {
     { id: "skills", label: "SKILLS", icon: Code2 },
     { id: "projects", label: "PROJECTS", icon: FolderGit2 },
     { id: "contact", label: "CONTACT", icon: Mail },
-    { id: "admin", label: "ADMIN", icon: ShieldCheck , link: "http://localhost:5174/admin/login" },
+    { id: "admin", label: "ADMIN", icon: ShieldCheck , link: "https://protfolio-1-ys84.onrender.com/admin/login" },
   ];
 
   const handleNavClick = (id) => {
