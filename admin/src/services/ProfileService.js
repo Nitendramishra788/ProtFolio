@@ -1,5 +1,5 @@
 import axios from "axios";
-const API = "http://localhost:3000/api/profile";
+const API = "https://protfolio-ci33.onrender.com/api/profile";
 
 
 export const getProfile = async ()=>{

@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API ="http://localhost:3000/api/projects";
+const API ="https://protfolio-ci33.onrender.com/api/projects";
 
 // get all data
 

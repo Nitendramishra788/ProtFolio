@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API =
-"http://localhost:3000/api/skills";
+"https://protfolio-ci33.onrender.com/api/skills";
 
 // GET ALL SKILLS
 export const getSkills =

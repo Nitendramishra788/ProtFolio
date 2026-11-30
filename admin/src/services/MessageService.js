@@ -1,5 +1,5 @@
 import axios from "axios";
-const API = "http://localhost:3000/api/messages";
+const API = "https://protfolio-ci33.onrender.com/api/messages";
 
 // get all message 
 
