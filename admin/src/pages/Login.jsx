@@ -26,7 +26,7 @@ function Login() {
 
     try {
       const { data } = await axios.post(
-        "http://localhost:3000/api/auth/login",
+        "https://protfolio-ci33.onrender.com/api/auth/login",
         formData
       );
 
